@@ -1,0 +1,262 @@
+.bot_message {
+  display: flex;
+  align-items: flex-start;
+  /* gap: 0.625rem; */
+  gap: 1.5rem;
+}
+
+.bot_message.bot {
+  flex-direction: row;
+}
+
+.bot_message.user {
+  flex-direction: row-reverse;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+.bot .avatar {
+  background-color: rgba(255, 123, 0, 0.2);
+}
+
+.user .avatar {
+  background-color: rgba(213, 217, 0, 0.2);
+}
+
+.bot .avatar svg {
+  color: var(--color-primary);
+}
+
+.user .avatar svg {
+  color: var(--color-secondary);
+}
+
+.message-content {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 1.5rem;
+  /* line-height: 19.5px; */
+}
+
+.bot .message-content {
+  background-color: #ff7b0040;
+  border-radius: 0.1rem 0.6rem 0.6rem 0.6rem;
+}
+
+.user .message-content {
+  background-color: rgb(108 108 108 / 48%);
+  /* border-radius: 0.4rem; */
+  border-radius: 0.6rem 0.1rem 0.6rem 0.6rem;
+}
+
+.message-text {
+  /* font-size: 0.75rem; */
+  font-size: 0.85rem;
+}
+
+.bot .message-text {
+  color: #fff;
+}
+
+.user .message-text {
+  color: #fff;
+}
+
+.iconStyle {
+  width: 2.5rem;
+}
+
+p.chat-msg-one pre::first-line {
+  line-height: 2.5;
+}
+
+.message-text.chat-msg-one div p {
+  font-size: 0.85rem;
+  margin: 0;
+  padding: 0;
+}
+.message-text.chat-msg-one div p strong {
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.bot-chart {
+  margin: 3rem 0 1.5rem 0;
+  background-color: #1b1c1e;
+  color: #000;
+}
+
+.message-suggestions {
+  font-size: 0.7rem;
+  color: #fff;
+  display: flex;
+  /* flex-wrap: wrap; */
+  flex-direction: column;
+  gap: 8px;
+  padding: 2px;
+  margin-top: 6px;
+  width: 60%;
+  max-width: 600px;
+  margin-left: auto;
+  justify-content: flex-end;
+  margin-right: 0.5rem;
+}
+
+div.message-suggestions > p.message-suggestion {
+  box-shadow: 0 0 0 0.5px #d5d9004d;
+  /* border-radius: 2px; */
+  border-radius: 5px 0px 5px 5px;
+  padding: 5px;
+  outline: none;
+  cursor: pointer;
+  margin-left: auto;
+  width: fit-content;
+}
+
+p.message-suggestion:hover {
+  background-color: #d5d900;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.message-container {
+  max-width: 700px;
+  width: 60%;
+}
+
+.wide-chat-window .message-container {
+  width: 65%;
+  max-width: 65%;
+}
+
+.wide-chat-window .message-container:has(div.chat-msg-one),
+.wide-chat-window .message-container:has(.typing-animation),
+.wide-chat-window .message-container:has(.error-msg) {
+  max-width: 500px;
+}
+
+.user .message-container {
+  width: fit-content;
+  max-width: 60%;
+}
+
+.markdown-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1rem 0rem;
+  line-height: 1.2rem;
+  text-align: justify;
+}
+
+.error-msg .markdown-container {
+  padding: 0;
+}
+
+.markdown-container > ul,
+.markdown-container > ol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-left: 1.4rem;
+}
+
+.markdown-container li ul,
+.markdown-container ul li {
+  margin-left: 0.8rem;
+  margin-top: 0.5rem;
+}
+.markdown-container li {
+  margin-top: 10px;
+}
+
+.markdown-container li {
+  font-size: 0.85rem;
+}
+
+.markdown-container > h1,
+.markdown-container > h2,
+.markdown-container > h3,
+.markdown-container > h4,
+.markdown-container > h5,
+.markdown-container > h6 {
+  margin-top: 1rem;
+}
+
+.markdown-container li p {
+  display: inline;
+}
+
+/* table styles */
+.markdown-container table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin: 1rem 0;
+}
+
+.markdown-container th,
+.markdown-container td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.markdown-container > p:last-child,
+.markdown-container > p:first-child {
+  margin: 1rem 0rem;
+}
+
+.markdown-container h1 {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.markdown-container h2 {
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+
+.markdown-container h3 {
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.markdown-container h4,
+.markdown-container h5,
+.markdown-container h6 {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.markdown-container p {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.bot_message.user .markdown-container,
+.bot_message.user .markdown-container > *:last-child,
+.bot_message.user .markdown-container > *:first-child {
+  margin: 0;
+  padding: 0;
+}
+
+.markdown-container > p > em,
+.markdown-container > p > strong,
+.markdown-container > em,
+.markdown-container hr {
+  display: inline-block;
+  margin-top: 0.9rem;
+}
+
+.markdown-container img {
+  display: none;
+}

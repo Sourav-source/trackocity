@@ -1,0 +1,60 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background-color: transparent;
+  position: relative;
+  /* padding: 20px; */
+  margin: 2px;
+  /* margin-left: 233.43px; */
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  z-index: 999;
+}
+
+.dates-field {
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: max-content;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 4.727px;
+  border: 0.945px solid #fff;
+  text-align: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.react-datepicker__day--today {
+  font-weight: bold;
+  background-color: #ff7b00 !important;
+  border-width: 2px;
+  border-radius: 0.3rem;
+}

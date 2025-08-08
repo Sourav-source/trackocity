@@ -1,0 +1,46 @@
+.chat-container {
+  overflow-y: auto;
+  padding: 1.5rem;
+  height: 50vh;
+  min-height: 350px;
+}
+
+.chat-container > * + * {
+  margin-top: 1rem;
+}
+
+.chart_btn_styles {
+  /* background-color: brown; */
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chart_btn_styles button {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 5px 8px;
+  min-width: 50px;
+}
+
+.chart-button.active {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.chart-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f3f4f6;
+  color: #4b5563;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chart-button:focus {
+  /* outline: 4px auto -webkit-focus-ring-color; */
+}

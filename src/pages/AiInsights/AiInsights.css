@@ -1,0 +1,172 @@
+/* Root Dashboard Container */
+.daily-ai-insights.dashboard-root {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+  /* background-color: #24180f; */
+  overflow-x: hidden;
+}
+
+/* Layout Container */
+.daily-ai-insights .layout-container {
+  display: flex;
+  height: 100%;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+/* Main Content Area */
+.daily-ai-insights .main-content {
+  gap: 0.25rem;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  flex-direction: column;
+  padding-bottom: 2rem;
+}
+
+/* Content Area */
+.daily-ai-insights .content-area {
+  width: fit-content;
+  min-width: 90%;
+  background: rgb(27 28 30);
+  width: fit-content;
+  margin: 2rem auto;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+/* markdown styles */
+
+.markdown-content-area {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  font-size: 1rem;
+  max-width: 800px;
+  padding: 0.5rem 2.5rem 1rem 2.5rem;
+}
+
+.markdown-content-area h1,
+.markdown-content-area h2,
+.markdown-content-area h3,
+.markdown-content-area h4,
+.markdown-content-area h5,
+.markdown-content-area h6 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.markdown-content-area h1 {
+  font-size: 2rem;
+  /* border-bottom: 2px solid #eaecef; */
+  padding-bottom: 0.3rem;
+}
+
+.markdown-content-area h2 {
+  font-size: 1.5rem;
+  /* border-bottom: 1px solid #eaecef; */
+  padding-bottom: 0.2rem;
+  color: #ff7b00;
+}
+
+.markdown-content-area h3 {
+  font-size: 1.25rem;
+}
+
+.markdown-content-area p {
+  margin: 1rem 0;
+}
+
+.markdown-content-area a {
+  color: #0366d6;
+  text-decoration: underline;
+}
+
+.markdown-content-area a:hover {
+  text-decoration: none;
+}
+
+.markdown-content-area ul,
+.markdown-content-area ol {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.markdown-content-area li {
+  margin: 0.5rem 0;
+}
+
+.markdown-content-area blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  background-color: #2c2d31;
+  border-left: 4px solid #ff7b01;
+  color: #b3b703;
+  font-style: italic;
+  width: fit-content;
+  min-width: 500px;
+}
+
+.markdown-content-area code {
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+.markdown-content-area pre {
+  background-color: #282c34;
+  color: #ffffff;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+
+.markdown-content-area pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+.markdown-content-area img {
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 4px;
+}
+
+.markdown-content-area table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.markdown-content-area th,
+.markdown-content-area td {
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.markdown-content-area th {
+  background-color: rgba(180, 180, 180, 0.2);
+}
+
+.markdown-content-area ul li > p {
+  margin: 0;
+}
+
+.markdown-content-area ul li ul,
+.markdown-content-area ul li ol,
+.markdown-content-area ol li ul {
+  margin-top: 0.5rem;
+}
+
+.markdown-content-area hr {
+  /* width: 60%; */
+  display: none;
+}

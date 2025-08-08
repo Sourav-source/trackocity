@@ -1,0 +1,77 @@
+/* Unique container for SalesVelocityTable */
+.sales-velocity-table-container {
+  background-color: #1B1C1E;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+/* Scoped Table Header */
+.sales-velocity-table-container .rdt_TableHead {
+  background-color: #1B1C1E;
+  color: #FF7B00;
+  font-weight: bold;
+  border-top: 1px solid #bbb !important
+}
+
+/* Scoped Header Cells */
+.sales-velocity-table-container .rdt_TableHeadRow .rdt_TableCol {
+  color: #FF7B00;
+ font-size: 16px;
+ font-weight: 400;
+  
+  padding: 10px;
+  border-bottom: 1px solid #bbb;
+}
+
+/* Scoped Row Styling */
+.sales-velocity-table-container .rdt_TableRow {
+  background-color: #1B1C1E;
+  color: #ffffff;
+  font-size: 15px;
+  border-bottom: 1px solid #bbb !important; /* Force the border to show */
+ 
+}
+
+/* Bold Styling for Totals Row */
+.sales-velocity-table-container .totals-row {
+  font-weight: bold;
+}
+
+/* Scoped Column Data Cells */
+.sales-velocity-table-container .rdt_TableCell {
+  padding: 10px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* Scoped Pagination */
+.sales-velocity-table-container .rdt_Pagination {
+  background-color: #1B1C1E;
+  color: #ffffff;
+}
+
+.sales-velocity-table-container .rdt_Pagination button {
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  padding: 0px;
+  margin: 5px;
+  cursor: pointer;
+  background-color: #333;
+  color: #ffffff;
+  transition: background-color 0.2s;
+}
+
+.sales-velocity-table-container .rdt_Pagination button:hover {
+  background-color: #444;
+}
+
+.sales-velocity-table-container .rdt_Pagination button:focus {
+  outline: none;
+  background-color: #555;
+}
+
+
+

@@ -1,0 +1,12 @@
+.button-line {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.minion {
+  height: 0.2rem;
+  width: 0.2rem;
+  border-radius: 50%;
+  background-color: #dad8d8;
+}

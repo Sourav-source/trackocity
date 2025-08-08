@@ -1,0 +1,334 @@
+/* .clear-button {
+  cursor: pointer;
+} */
+.back-button {
+  margin-top: -10px;
+}
+
+.creative-container {
+  position: relative;
+  height: 100%;
+}
+
+/* .creative-heading {
+  font-size: 1.8rem;
+  color: #fff;
+} */
+
+/* .table .rdt_Table .rdt_TableHeadRow :nth-child() */
+
+/* .creative-body {
+  padding: 20px;
+} */
+
+.apexcharts-toolbar {
+  display: none;
+}
+
+.apexcharts-zoomin-icon {
+  display: none;
+}
+
+.apexcharts-zoomout-icon {
+  display: none;
+}
+
+.apexcharts-reset-icon {
+  display: none;
+}
+
+/* .appexcharts-pan-icon {
+  display: none;
+} */
+
+.metrix-box {
+  /* padding: 10px 35px; */
+  padding: 0px 25px;
+}
+
+.creative-body {
+  overflow-y: scroll;
+  /* // .integration-body-section { */
+  width: 100%;
+  /* height: calc(100vh - 88px); */
+
+  /* padding: 30px 70px; */
+  padding: 32px 20px;
+  /* height: 100%; */
+  height: calc(100% - 88px);
+}
+
+.creatives-grid {
+  height: 100%;
+  /* width: 100%; */
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(300px, 1fr)
+  ); /* Always 4 columns, flexible width */
+  /* gap: 40px; Optional: adds spacing between grid items */
+  /* width: 80%; Ensure the grid takes full width of its container */
+  gap: 30px;
+}
+
+.creative .card {
+  background-color: black;
+  height: 400px;
+  width: 100%;
+}
+
+.table {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.creative-grid-container {
+  display: flex; /* Enable flexbox for centering */
+  justify-content: center; /* Center the grid horizontally */
+  align-items: center; /* Center the grid vertically if needed */
+  width: 80%;
+
+  margin: auto;
+  margin-top: 40px;
+  /* margin-left: 12.5%; */
+  margin-bottom: 2.75rem;
+}
+
+/* .table .rdt_Table .rdt_TableHeadRow :nth-child(n) { */
+/* border-right: 1px solid; */
+/* } */
+
+/* .table .rdt_Pagination :nth-child(1) {
+  display: none;
+} */
+
+.table .rdt_Table .rdt_TableHeadRow .rdt_TableCol:nth-child(2) {
+  min-width: 380px;
+}
+
+.table .rdt_Table .rdt_TableHeadRow :nth-child(2) {
+  position: sticky !important;
+  left: 40px !important;
+  background-color: #4d4d4d;
+  z-index: 10;
+  /* min-width: 380px; */
+  border: none;
+  /* border-bottom: 1px solid; */
+}
+
+.table .rdt_Table .rdt_TableHeadRow :first-child {
+  position: sticky !important;
+  /* left: 25px; */
+  /* min-width:90px; */
+
+  z-index: 2;
+}
+
+.table .rdt_Table .rdt_TableBody .rdt_TableRow :nth-child(2) {
+  position: sticky !important;
+  left: 40px;
+  border-right: 1px solid;
+  z-index: 10;
+  /* min-width: 380px; */
+  padding-left: 2px;
+  padding-right: 10px;
+}
+.table .rdt_Table .rdt_TableHeadRow .rdt_TableCol:nth-child(2) {
+  min-width: 380px;
+  border-right: 1px solid;
+}
+
+.table .rdt_Table .rdt_TableBody .rdt_TableRow > *:nth-child(n) {
+  border-right: 1px solid;
+}
+
+.table .rdt_Table .rdt_TableBody .rdt_TableRow :nth-child(1) {
+  border-right: none;
+  border: none;
+}
+
+.table .rdt_Table .rdt_TableHeadRow .rdt_TableCol:nth-child(1) {
+  border: none;
+  flex: 0 0 40px;
+  min-width: 40px;
+  z-index: 3;
+  background-color: #4d4d4d;
+  border-radius: 5px 0 0 5px;
+}
+
+/* .creative-data-table .rdt_TableHeadRow .rdt_TableCol_Sortable {
+  border-right: 1px solid;
+} */
+
+.table .rdt_Table .rdt_TableHeadRow .rdt_TableCol:nth-child(1) div {
+  border: none;
+  padding-left: 20px;
+}
+
+.table .rdt_Table .rdt_TableBody .rdt_TableRow :last-child {
+  border-right: none;
+}
+
+.custom-checkbox {
+  appearance: none; /* Remove default checkbox */
+  width: 16px;
+  height: 16px;
+  border: 2px solid white; /* Default border */
+  border-radius: 3px;
+  background-color: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.custom-checkbox:checked {
+  background-color: #ff7b00; /* Checkbox background when checked */
+  border: 2px solid white; /* Border when checked */
+}
+.custom-checkbox:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.custom-checkbox:checked::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 4px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.head-checkbox.custom-checkbox {
+  min-width: 20px;
+  height: 20px;
+  border: none;
+}
+
+.head-checkbox.custom-checkbox::before {
+  top: 3px;
+  left: 6px;
+  width: 4px;
+  height: 9px;
+}
+
+.pop {
+  position: absolute;
+  top: -90px;
+}
+
+/* .hookhead {
+  position: relative;
+  top: -200px;
+} */
+
+.rdt_Pagination button svg {
+  fill: #fff;
+}
+
+/* .hook {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+} */
+
+/* .pop {
+  position: absolute;
+} */
+
+/* .hook-icon {
+  position: absolute;
+  top: -100px;
+} */
+
+/* AdMetric */
+
+.ad-breakdown-body {
+  background-color: #1b1b1c;
+  margin-inline: auto;
+
+  border-radius: 16px;
+}
+.ad-metric {
+  z-index: 20;
+  margin-inline: auto;
+  border-radius: 20px;
+  background: #1b1b1c;
+}
+
+.ad-breakdown-main-body {
+  /* height: calc(100vh - 88px); */
+  height: calc(100% - 88px);
+  padding-top: 2rem;
+  overflow-y: scroll;
+  padding-inline: 50px;
+}
+.ad-breakdown {
+  z-index: 20;
+  padding: 20px;
+  margin-inline: auto;
+  border-radius: 20px;
+  background: #1b1b1c;
+}
+
+.tooltip {
+  background-color: #000;
+  opacity: 1;
+  border: none;
+}
+
+@media screen and (min-width: 1075px) {
+  .creatives-grid {
+    grid-template-columns: repeat(4, 1fr);
+    /* width: 100%; */
+  }
+}
+@media screen and (max-width: 1299px) {
+  .creative-card {
+    height: 400px;
+  }
+}
+
+@media screen and (min-width: 1509px) {
+  .creative-card {
+    height: 400px;
+  }
+  .creative-grid-container {
+    margin-top: 45px;
+  }
+}
+@media screen and (min-width: 1700px) {
+  .creative-card {
+    height: 400px;
+  }
+  .creative-grid-container {
+    margin-top: 45px;
+  }
+}
+
+@media screen and (min-width: 1301px) and (max-width: 1920px) {
+  .creative-card {
+    height: 500px;
+  }
+  .image-container .card-img {
+    width: 100%;
+    height: 257px;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .creative-grid-container {
+  }
+}
+
+.creative-popup-container {
+  margin-top: 4px;
+}
+
+/* .creative-drop-down-css {
+  margin-top: 10px;
+  margin-bottom: 12px;
+  margin-left: -70px;
+} */

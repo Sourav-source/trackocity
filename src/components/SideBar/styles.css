@@ -1,0 +1,119 @@
+.main-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  /* gap: 15px; */
+  height: 100vh;
+  /* width: 100vw; */
+  height: 100%;
+}
+
+/* .sidebar-container {
+    height: 100%;
+    min-height: 500px;
+    width: 300px;
+} */
+
+.sidebar-container {
+  position: fixed;
+}
+
+.data-container {
+  height: 100%;
+  /* width: calc(100% - 213px); */
+  width: 100%;
+  background: url("../../assets/backgroundImages/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background:linear-gradient(to right,#0f0f0f,#191919,#3e3d3d,#494848,#676767,#979696,#FFFFFF);  */
+  overflow-y: scroll;
+  /* transition: width 1s; */
+}
+
+/* .data-container-collapsed {
+  width: calc(100% - 78px);
+} */
+
+.data-container > div {
+  height: 100%;
+}
+
+.trackocity-logo {
+  width: 3rem;
+  height: 50px;
+  margin: 16px auto;
+  display: block;
+  cursor: pointer;
+  transition: width 1s;
+}
+
+.trackocity-logo-collapsed {
+  width: 49.743px;
+  /* height: auto; */
+}
+
+.menu-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.menu-icon-two {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.ps-submenu-content {
+  background-color: #1b1c1e !important;
+}
+
+.ps-menu-button:hover {
+  background-color: #171818 !important;
+}
+.ps-active:hover {
+  background-color: #f37601 !important;
+  color: #221f1d !important;
+  border-radius: 6px !important;
+}
+
+.last-item {
+  position: absolute !important;
+  bottom: 20px !important;
+  width: 190px !important;
+}
+
+.last-item-collapsed {
+  position: absolute !important;
+  bottom: 20px !important;
+  width: 0 !important;
+}
+
+.ps-menu-button {
+  padding-right: 20px !important;
+}
+
+.css-wx7wi4 {
+  margin-right: 0 !important;
+}
+
+.ps-menuitem-root {
+  margin: 4px 0 !important;
+}
+
+.ps-menu-button-fit > li > a {
+  width: fit-content !important;
+  min-width: 100%;
+}
+
+.ps-menu-button:hover {
+  background-color: #f37601 !important;
+  color: #221f1d !important;
+  border-radius: 6px !important;
+}
+
+.menu-icon:hover {
+  z-index: 999 !important;
+}
+
+.menu-icon-two:hover {
+  z-index: 999 !important;
+}

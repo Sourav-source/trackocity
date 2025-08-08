@@ -1,0 +1,362 @@
+.cutomize-columns-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background: rgba(0, 0, 0, 0.5); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.column-styles {
+  height: 90%;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+.yellow-text {
+  color: yellow;
+}
+
+.custom-two-container {
+  height: 88%;
+}
+
+.search-custom {
+  border-radius: 5px;
+  background-color: transparent;
+  border: none;
+  border: 1px solid white;
+  width: 100%;
+  padding: 5px;
+  padding-left: 30px;
+  align-items: center;
+  color: white;
+}
+.custom-two-part-two {
+  height: 85%;
+  overflow: auto;
+  font-size: 12px;
+  scrollbar-width: none;
+}
+
+.custom-two-container .filter-btns {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem 0px;
+  margin-bottom: 1rem;
+}
+.custom-two-container .filter-btns .filter-btn {
+  padding: 4px 10px;
+  outline: none;
+  background: rgb(124 125 76 / 42%);
+  color: #fff;
+  cursor: pointer;
+  border: 1px solid #d5d900;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.custom-two-container .filter-btns .filter-btn.active {
+  background-color: #ff7b00;
+  color: #fff;
+
+  border: none;
+  outline: none;
+}
+
+.custom-two-container .create-custom-metrics-btn {
+  outline: none;
+  background: none;
+  color: #d5d900;
+  cursor: pointer;
+  border: none;
+  flex: 1;
+  text-align: right;
+  margin-right: 1rem;
+}
+
+.crossc {
+  /* height: 0.8rem;
+  width: 0.8rem; */
+  background-color: transparent;
+  border: none;
+  display: flex;
+  cursor: pointer;
+}
+
+.crossc svg {
+  fill: #fff;
+}
+
+.task {
+  justify-content: space-between;
+  display: flex;
+  gap: 10px;
+  background-color: #ffffff25;
+  width: 100%;
+  padding: 4px 6px;
+  touch-action: none;
+  margin-bottom: 8px;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.task > div {
+  display: flex;
+  gap: 0.8rem;
+  font-size: 0.6rem;
+  align-items: center;
+}
+
+.ticks {
+  padding: 6px;
+  overflow: auto;
+  display: flex;
+  gap: 8px;
+}
+.custom-line {
+  margin-top: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid white;
+  font-size: 0.8rem;
+}
+
+.custom-three-container {
+  padding: 20px;
+  height: 92%;
+  /* overflow: hidden; */
+}
+
+.custom-three-part-one {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.search-custom::placeholder {
+  color: #fff; /* White placeholder text */
+  opacity: 0.7; /* Slight opacity to make it less harsh (optional) */
+}
+
+.custom-search-icon {
+  position: absolute;
+  top: 6px;
+  left: 10px;
+}
+
+.cutomize-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, -50%);
+  /* background-color: black; */
+  /* height: 75%; */
+  height: 85%;
+  color: white;
+  width: 65%;
+  z-index: 999;
+  /* background: linear-gradient(
+    102deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(240, 240, 240, 0.06) 51.9%,
+    rgba(213, 217, 0, 0.04) 100%
+  );
+  backdrop-filter: blur(6px); */
+  border-radius: 12px;
+  font-family: "Lato", sans-serif;
+  overflow: hidden;
+}
+
+.cutomize-container-1,
+.glass-padding {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* backdrop-filter: blur(3px); */
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.1);
+  z-index: -1;
+}
+
+.glass-layer {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  z-index: -20;
+}
+
+.break {
+  border-bottom: 1px solid white;
+}
+.metric-custom {
+  color: yellow;
+}
+
+.custom-two-part-one {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+}
+
+.break p {
+  margin-left: 10px;
+}
+.break.custom-one {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 10px;
+  height: 8%;
+}
+
+.break.custom-two {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding-inline: 15px;
+  padding-top: 10px;
+  height: 14%;
+}
+.break.custom-three {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding-inline: 15px;
+  padding-top: 10px;
+  height: 35%;
+}
+.break.custom-four {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 15px;
+  height: 20%;
+}
+.break.custom-five {
+  border-bottom: none;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 15px;
+  height: 20%;
+}
+.main-left {
+  height: 100%;
+}
+
+.cutomize-cancel,
+.transparent-btn {
+  /* padding: 9px 0; */
+  border-radius: 6px;
+  border: 1px solid #d5d900;
+  outline: none;
+  background: rgb(124 125 76 / 42%);
+  /* background: rgba(213, 217, 0, 0.5); */
+  color: #fff;
+  /* font-size: 16px; */
+  font-weight: 500;
+  cursor: pointer;
+  padding-inline: 20px;
+}
+
+.cutomize-apply {
+  padding: 8px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #ff7b00;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  padding-inline: 20px;
+}
+
+.transparent-btn svg {
+  margin-right: 8px;
+}
+
+.break p {
+  font-size: 14px;
+}
+
+.cutomize-buttons-container {
+  padding-inline: 30px;
+  padding-bottom: 10px;
+  gap: 20px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.cutomize-buttons {
+  gap: 20px;
+  display: flex;
+}
+
+.cutomize-part-one {
+  padding-inline: 2rem;
+  padding-top: 1rem;
+  width: 100%;
+  height: 90%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.2rem;
+  margin-inline: auto;
+}
+
+.cutomize-data {
+  height: 90%;
+}
+
+.cutomize-data-one {
+  width: 35%;
+  background: #1b1c1e;
+  height: 100%;
+  border-radius: 9px;
+}
+.cutomize-data-two {
+  padding: 20px;
+  width: 85%;
+  background: #1b1c1e;
+  height: 100%;
+  border-radius: 9px;
+}
+.cutomize-data-three {
+  width: 35%;
+  background: #1b1c1e;
+  height: 100%;
+  border-radius: 9px;
+}
+
+.title-cutomize {
+  padding-inline: 2.5rem;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid white;
+  font-size: 1rem;
+  position: relative;
+}
+
+.line-checkbox.custom-checkbox:checked {
+  border: none;
+}
+
+@media screen and (max-width: 1400px) {
+  .cutomize-container {
+    width: 75%;
+  }
+
+  .task > div {
+    display: flex;
+    gap: 0.7rem;
+    font-size: 0.65rem;
+  }
+}

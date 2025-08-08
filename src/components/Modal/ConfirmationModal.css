@@ -1,0 +1,108 @@
+/* Modal overlay */
+.confirmation-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.confirmation-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgb(255 255 255 / 10%);
+  backdrop-filter: blur(2px);
+}
+
+/* Modal content */
+.confirmation-modal-content {
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+  z-index: 1001;
+  border: 2px solid #ff7b00;
+  box-shadow: 0px 0px 12.7px 0px #ff7b00bf;
+  background: #1b1c1e;
+  color: #ffffff;
+}
+
+.confirmation-modal-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.confirmation-modal-message {
+  color: #ffffff7a;
+  margin-bottom: 24px;
+}
+
+/* Button container */
+.confirmation-modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+/* Action buttons */
+.confirmation-cancel-button {
+  padding: 8px 16px;
+  background: #42444880;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.confirmation-cancel-button:hover {
+  background-color: #ff7b00de;
+}
+
+.confirmation-confirm-button {
+  padding: 8px 16px;
+  background-color: #ff7b00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.confirmation-confirm-button:hover {
+  background-color: #cc7523;
+}
+
+.confirmation-modal-buttons button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.main-container aside {
+  z-index: 99999;
+}
+
+.confirmation-modal-input-container {
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.confirmation-modal-input-container input {
+  width: 100%;
+  padding: 10px;
+  background-color: #424448;
+  outline: none;
+  border: 1px solid #cc7523;
+  color: #fff;
+  border-radius: 4px;
+}

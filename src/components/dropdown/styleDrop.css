@@ -1,0 +1,115 @@
+.custom-dropdown-container {
+  position: relative;
+  width: 390px; /* Width of the dropdown field */
+  margin: 0 auto; /* Center the container horizontally */
+}
+
+.custom-dropdown-header {
+  margin-left: 40px;
+  font-size: 15px;
+
+  color: white;
+  padding: 12px;
+
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 200px;
+  border-radius: 7px 7px 7px 7px;
+  background: #24262a;
+  box-shadow: 0px 4px 25px 0px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10.149999618530273px);
+}
+
+.dropdown-arrow {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 8px solid white; /* Default down arrow */
+  transition: transform 0.3s ease-in-out;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg); /* Rotate the arrow to make it point upwards */
+}
+
+.custom-dropdown-list {
+  list-style: none;
+  margin-left: 50px;
+  /* margin-right: ; */
+  margin: 0;
+  padding: 0;
+  background-color: #544c4a;
+  position: absolute;
+  width: 170px; /* Narrower width for the expanded options list */
+  left: 36%; /* Center the options list */
+
+  transform: translateX(-50%); /* Adjust position to center the narrower list */
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  overflow-y: scroll;
+  /* height: 130px; */
+  max-height: 130px;
+}
+
+.custom-dropdown-list li {
+  font-size: 15px;
+  padding: 6px;
+  color: white;
+  background-color: #27282b; /* Set background color for options */
+  cursor: pointer;
+  border-bottom: 1px solid white;
+}
+
+.custom-dropdown-list li:last-child {
+  border-bottom: none;
+  border-radius: 0 0 6px 6px; /* Add rounded corners to the last option */
+}
+
+.custom-dropdown-list li:hover {
+  background-color: #98541c; /* Hover effect background */
+}
+
+.custom-dropdown-header:focus {
+  outline: none;
+}
+
+.custom-dropdown-header::placeholder {
+  color: #fff;
+  font-family: lato;
+}
+
+.custom-dropdown.open {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"%3E%3Cpath d="M7 14l5-5 5 5z"%3E%3C/path%3E%3C/svg%3E'); /* Flipped arrow */
+  background-size: 25px; /* Keep larger arrow size */
+}
+
+/* Adjust the container of the header and dropdown */
+.creative-header-section {
+  display: flex;
+  align-items: center; /* Align items vertically centered */
+  justify-content: space-between; /* Reduces unnecessary spacing */
+  margin-bottom: 0px; /* Reduce the margin between elements */
+  padding: 10px; /* Adjust padding if needed */
+}
+
+/* Adjust the heading itself */
+/* .creative-header-section h2 { */
+  /* Reduce the right margin of the heading */
+  /* font-size: 34px; Adjust font size if necessary */
+/* } */
+
+/* Adjust the dropdown position */
+.custom-dropdown-container {
+  margin-left: 0px; /* Set to zero or reduce the left margin */
+}
+
+/* Ensure no extra margins or padding on the dropdown */
+.custom-dropdown {
+  margin-left: 0px; /* Remove any extra margin */
+  margin-right: 0px; /* Remove any extra margin */
+  padding: 0; /* Ensure padding is minimal */
+}

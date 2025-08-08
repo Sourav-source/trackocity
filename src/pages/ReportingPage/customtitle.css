@@ -1,0 +1,29 @@
+.css-b62m3t-container {
+  width: 100% !important;
+}
+
+.hoverable:hover {
+  font-weight: bold;
+  text-decoration: underline !important;
+}
+
+.filter-bread-crumb {
+  position: absolute;
+  top: -10px;
+  right: -11px;
+  background-color: #1b1c1e;
+  color: #ff7b00;
+  border: 0.5px solid #d5d900;
+  padding: 0px 4px 1px 4px;
+  border-radius: 50%;
+  font-weight: bolder;
+  font-size: math;
+}
+
+.filter-on {
+  background-color: #ff7b00 !important;
+}
+
+.filter-off {
+  background-color: #313235 !important;
+}

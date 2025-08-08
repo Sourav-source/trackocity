@@ -1,0 +1,12 @@
+.icon {
+  /* margin-right:-50px ; */
+  z-index: 2000;
+  position: relative;
+}
+
+.profile-icon {
+  cursor: pointer;
+  height: 2.5rem;
+  width: 2.5rem;
+}
+

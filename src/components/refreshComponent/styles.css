@@ -1,0 +1,13 @@
+.refresh-icon {
+  background-color: #fe7a00;
+  color: #1b1c1e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 4px;
+}

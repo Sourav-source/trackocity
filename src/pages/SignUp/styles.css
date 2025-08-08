@@ -1,0 +1,696 @@
+/* @media screen and (min-width: 2000px) {
+  .form-container {
+    width: 40vw;
+    height: 65%;
+  }
+}
+@media screen and (max-width: 1999px) {
+  .form-container {
+    max-width: 50% !important;
+    width: 70vw !important;
+    height: 65% !important;
+  }
+} */
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 34.25vw;
+  max-width: 700px;
+
+  padding: 35px 50px;
+  margin: 0 auto;
+  margin-top: 50px;
+
+  border-radius: 21.204px;
+  background: linear-gradient(
+    146deg,
+    rgba(88, 87, 87, 0.15) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  box-shadow: 3.39265px 3.39265px 19.84698px 0px rgba(0, 0, 0, 0.49);
+  backdrop-filter: blur(4.240807056427002px);
+}
+
+.input-label-name {
+  position: relative;
+}
+
+.input-field-with-icon {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.input-field-with-icon input {
+  padding-right: 30px;
+}
+
+.input-field-with-icon .input-icon {
+  position: absolute;
+  font-size: 22px;
+  top: 20px;
+  right: 20px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.input-field-with-mailicon {
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: space-between;
+}
+.input-field-with-mailicon input {
+  padding-right: 30px;
+}
+
+.input-field-with-mailicon .input-icon {
+  position: absolute;
+  font-size: 22px;
+  top: 22px;
+  right: 20px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  margin-left: 7px;
+  margin-right: 10px;
+}
+.heading {
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.login-link {
+  color: #c7cb00;
+
+  font-family: Montserrat;
+  font-size: 15.7px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+
+.input-field-container {
+  margin-bottom: 10px;
+}
+.input-field-container-phonenumber {
+  display: flex;
+  flex-direction: row;
+
+  /* overflow:hidden; */
+}
+
+.input-field {
+  display: flex;
+  padding-right: 12px;
+  padding: 9px 12px;
+
+  width: 100%;
+
+  align-items: center;
+  gap: 9px;
+  border-radius: 5px;
+  border: 0.848px solid #fff;
+  gap: 8.482px;
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+
+  color: white;
+  font-family: lato;
+  font-size: 16.963px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  outline: none;
+}
+
+.input-field-phone-number {
+  display: flex;
+  width: 293px;
+  padding: 12.722px 8.482px;
+  /* align-items: center; */
+  /* gap: 146.732px; */
+}
+
+.dropdown-selected {
+  font-family: Montserrat, sans-serif;
+  color: white;
+  font-size: 14px;
+  /* font-size: 16.963px; */
+  font-weight: 100;
+}
+
+/* Container Styling */
+.account-type {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  margin-top: 12px;
+}
+
+.dropdown-item {
+  padding-left: 20px;
+  color: white;
+  background-color: #444;
+
+  border-bottom: 1px solid #555;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.dropdown-item:hover {
+  background-color: orange;
+}
+
+.input-field::placeholder {
+  color: #716f6f;
+  font-weight: 400;
+}
+
+.input-label {
+  color: #ffffff;
+  font-family: Montserrat;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.phone-number-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.contactnumber-input-field {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  padding: 12.722px 8.482px;
+  align-items: center;
+  gap: 146.732px;
+  border-radius: 4.241px;
+  border: 0.848px solid #fff;
+  background-color: transparent;
+
+  background-color: transparent;
+  /* color: #716F6F; */
+  color: white;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+  margin-left: 30px;
+  outline: none;
+}
+.and {
+  color: #ffffff;
+
+  font-family: Montserrat;
+  font-size: 16.963px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.contactnumber-input-field::placeholder {
+  color: #716f6f;
+}
+
+.link-style {
+  color: #ffffff;
+  font-family: Montserrat;
+  font-size: 14px;
+  margin-bottom: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+  /* padding-top: 20px; */
+  cursor: pointer;
+}
+
+.link-style:hover {
+  color: #e4e4e4;
+  text-decoration: underline;
+}
+
+.signup-input-field {
+  font-size: 12px;
+}
+
+.span-ele {
+  color: #fff;
+  font-family: lato;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.term-div {
+  display: grid;
+  gap: 10px;
+}
+
+.term-links {
+  margin-top: 30px;
+  display: flex;
+  gap: 1rem;
+}
+
+.form-starting-signup {
+  margin-top: 10px;
+  margin-left: 7px;
+  margin-right: 10px;
+}
+
+.create-acc-button {
+  display: inline-flex;
+  margin: 0 auto;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 50px;
+  background: #ff7b00;
+  box-shadow: 0px 3px 9px 0px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-family: Lato, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: padding 0.3s ease-in-out;
+  margin-left: 0px;
+}
+
+.create-acc-button:disabled {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* .suggestion-field {
+  font-size: 14px;
+  color: #c7cb00;
+  font-family: lato;
+  font-style: normal;
+} */
+/* .empty-suggestion {
+  font-size: 14px;
+  color: red;
+  font-family: lato;
+  font-style: normal;
+} */
+.error {
+  font-family: lato;
+  font-style: normal;
+  font-weight: 600;
+  width: 100%;
+  line-break: auto;
+  max-width: 498px;
+  color: red;
+}
+
+/* these below 4 styles{phone-input-override,form-control,react-tel-input,flag-dropdown} are for country code css overriden css styles */
+.phone-input-override {
+  width: 100px !important;
+}
+
+.form-control {
+  /* background-color: rgb(253, 214, 214) !important;
+    color: rgb(104, 7, 60);
+    height: 55px !important;
+    width: 300px !important; */
+  margin-left: 0px;
+}
+.react-tel-input {
+  margin-top: 10px !important;
+}
+
+.flag-dropdown {
+  background-color: transparent !important;
+}
+
+/* .success-message {
+  text-align: center;
+  color: #ff7b00;
+  font-size: 25px;
+  font-family: lato;
+  font-style: normal;
+} */
+
+.reg-pwd-wiew {
+  position: absolute;
+  right: 20px;
+  color: #808093;
+  font-size: 22px;
+  bottom: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.reg-pwd-wiew:hover {
+  color: #ff583329;
+}
+
+.name-field {
+  font-size: 16px;
+}
+
+.contactnumber-small {
+  display: none;
+}
+
+.reg-pwd-wiew:hover {
+  color: #ff5733;
+}
+
+@media only screen and (max-width: 620px) {
+  .form-container {
+    padding: 35px 25px;
+    margin-inline: auto;
+    width: 65%;
+    height: 436px;
+  }
+  .input-field-container-phonenumber {
+    display: none;
+  }
+
+  .dropdown-selected {
+    font-size: 12.381px;
+  }
+  .contactnumber-input-field-digit {
+    display: flex;
+    width: 50px;
+    height: 27.93px;
+    padding: 0px 8.482px;
+    align-items: center;
+
+    border-radius: 4.241px;
+
+    border: 0.848px solid #fff;
+    background-color: transparent;
+
+    background-color: transparent;
+
+    color: white;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 4px;
+
+    outline: none;
+  }
+  .and {
+    color: #ffffff;
+
+    font-family: Montserrat;
+    font-size: 16.963px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+
+  .contactnumber-small {
+    display: flex;
+  }
+
+  .contactnumber-input-field-phoneno {
+    display: flex;
+    width: 360px;
+    height: 27.93px;
+    padding: 0px 8.482px;
+    align-items: center;
+    gap: 146.732px;
+    border-radius: 4.241px;
+    border: 0.848px solid #fff;
+    background-color: transparent;
+
+    background-color: transparent;
+
+    color: white;
+    font-family: Montserrat;
+    font-size: 10.381px;
+    font-style: normal;
+
+    line-height: normal;
+    margin-top: 4px;
+
+    margin-left: 6px;
+    outline: none;
+  }
+  .and {
+    color: #fff;
+
+    font-family: Montserrat;
+    font-size: 16.963px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+  .contactnumber-input-small {
+    background-color: transparent;
+    color: white;
+    width: 50px;
+    padding-left: 5px;
+    font-size: 11.381px;
+    height: auto;
+    margin-top: 4px;
+    border-radius: 4px;
+    border: 1px solid white;
+    overflow-y: auto;
+    max-height: 30px;
+  }
+
+  .contactnumber-input-small option {
+    background-color: black;
+    color: white;
+    height: 40px;
+    padding: 8px;
+    overflow-y: auto;
+  }
+
+  .form-container {
+    height: 80%;
+    flex-shrink: 0;
+    top: 158px;
+    left: 17.59px;
+    gap: 0px;
+    border-radius: 12.976px;
+    background: linear-gradient(
+      146deg,
+      rgba(88, 87, 87, 0.15) 0%,
+      rgba(255, 255, 255, 0.03) 100%
+    );
+    box-shadow: 2.076px 2.076px 12.146px 0px rgba(0, 0, 0, 0.49);
+    backdrop-filter: blur(2.5951969623565674px);
+  }
+
+  .input-field-container {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .input-field-container-phonenumber {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+  }
+
+  .input-field {
+    height: 27.93px;
+    width: 100%;
+    position: relative;
+  }
+
+  /* .form-starting {
+    gap: 5px;
+    margin-top: 10px;
+  } */
+
+  /* .form-starting {
+    margin-top: 10px;
+  } */
+
+  .msg-signup {
+    font-size: 11px;
+  }
+  .msg {
+    font-size: 11px;
+  }
+  .reg-pwd-wiew {
+    top: 33px;
+    right: 12px;
+    font-size: 16px;
+  }
+  .contactnumber-input-field {
+    font-size: 14px;
+  }
+  .login-link {
+    font-size: 12px;
+  }
+  .header-container {
+    justify-content: space-around;
+    align-items: start;
+  }
+  .heading {
+    font-size: 16px;
+  }
+
+  .input-label {
+    font-size: 0.9rem;
+  }
+  .create-acc-button {
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+    width: 120px;
+    font-size: 12.381px;
+    font-weight: 700;
+  }
+  /* .term-div {
+   s gap: 20px;
+  } */
+  .term-links {
+    margin-top: 18px;
+    gap: 6px;
+  }
+
+  .link-style {
+    font-size: 10.381px;
+  }
+  .and {
+    font-size: 10.381px;
+  }
+  .error {
+    font-size: 10.381px;
+  }
+  .contactnumber-input-field-digit {
+    font-size: 10.381px;
+    padding-right: 40px;
+    overflow: auto;
+  }
+  .select-input {
+    background-size: 20px;
+    background-position: right center;
+    background-repeat: no-repeat;
+    padding-right: 30px;
+  }
+
+  .input-field {
+    margin-top: 4px;
+    margin-bottom: 0px;
+    font-size: 10.381px;
+  }
+  .input-field-with-icon .input-icon {
+    font-size: 14px;
+    top: 10px;
+    right: 13px;
+    color: #aaa;
+    cursor: pointer;
+  }
+  .input-field-with-mailicon .input-icon {
+    position: absolute;
+    top: 10px;
+    font-size: 13px;
+    right: 13px;
+    color: #aaa;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-height: 729px) {
+  .input-field-container {
+    margin-bottom: 5px;
+  }
+
+  .term-div {
+    gap: 10px;
+  }
+
+  .term-links {
+    margin-top: 15px;
+  }
+  .form-container {
+    padding: 25px 35px;
+  }
+}
+
+.dropdown-container {
+  border-radius: 0px 0px 3.041px 3.041px;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 2.432px 2.432px 4.865px 0px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6.081080913543701px);
+  border-radius: 5px;
+  width: 476px;
+  margin-left: -0.5px;
+  padding: 10px 0;
+}
+
+/* .selected {
+  background-color: ;
+} */
+
+.divider-line {
+  height: 1px;
+  background-color: white;
+  margin: 5px 0px;
+}
+
+.custom-dropdown-header {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dropdown-arrow {
+  margin-left: 10px;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+}
+
+@media screen and (min-width: 926px) {
+  .form-container {
+    max-width: 500px !important;
+    width: 100vw !important;
+    height: 20% !important;
+  }
+}
+
+@media screen and (min-width: 621px) and (max-width: 925px) {
+  .form-container {
+    max-width: 60% !important;
+    width: 100vw !important;
+    height: 65% !important;
+  }
+}
+
+.dropdown-placeholder {
+  color: #aaa; /* Placeholder color */
+}

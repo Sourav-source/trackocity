@@ -1,0 +1,60 @@
+.behaviour-table-card {
+  width: 100%;
+
+  position: sticky;
+  top: 0px;
+  z-index: 90;
+  padding: 10px;
+  background: #1b1c1e;
+}
+
+.profile-body-section-behaviour {
+  /* height: calc(100vh - 88px); */
+  height: calc(100% - 88px);
+  overflow: auto;
+}
+
+.component {
+  z-index: 9999 !important;
+  width: 98%;
+  margin-inline: auto;
+  justify-content: space-around;
+  display: flex;
+
+  align-items: center;
+
+  border-radius: 7px;
+
+  flex-shrink: 0;
+}
+
+.behaviour-container {
+  width: 95%;
+  border-radius: 20px;
+  background: #1b1c1e;
+
+  margin: 20px auto;
+  padding: 20px 30px;
+  display: flex;
+
+  justify-content: center;
+  gap: 30px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.dropdown-one {
+  position: absolute;
+  top: 100%;
+
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: white;
+  border: 1px solid #d5d900;
+  width: 300px;
+  z-index: 1000;
+}
+
+.last {
+  display: flex;
+  align-items: center;
+}

@@ -1,0 +1,86 @@
+.error-container {
+  max-width: 80%;
+  margin: auto;
+  margin-top: 2rem;
+  padding: 20px;
+  background-color: #1b1c1e;
+  border-radius: 8px;
+  color: whitesmoke;
+  box-shadow: rgba(255, 255, 255, 0.15) 0px 1px 2px 0px,
+    rgba(255, 255, 255, 0.25) 0px 4px 8px 3px;
+}
+
+.error-container {
+  max-height: 90vh; /* Set a maximum height for the container */
+  overflow: auto; /* Allow the container to scroll if content exceeds its height */
+  scrollbar-width: none; /* Hide scrollbar for Firefox */
+  -ms-overflow-style: none; /* Hide scrollbar for IE and Edge */
+}
+
+.error-container::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+}
+
+.error-container h1 {
+  font-size: 2rem;
+  /* color: #dc3545; */
+  color: #ff7b00;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.error-container p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.error-container ol {
+  padding-left: 20px;
+  margin: 20px 0;
+}
+
+.error-container ol li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.error-container ol li a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.error-container ol li a:hover,
+/* span:hover {
+  text-decoration: underline;
+} */
+
+.error-container span {
+  cursor: pointer;
+  color: #007bff;
+}
+
+.error-details,
+.error-stack {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  color: #333;
+  text-align: left;
+}
+
+pre {
+  white-space: pre-wrap; /* This makes sure the error stack is wrapped properly */
+}
+
+.error-details-bottom {
+  max-width: 80%;
+  margin: auto;
+  margin-top: 1rem;
+  font-size: smaller;
+}
+
+.toggle-details-btn {
+  cursor: pointer;
+}

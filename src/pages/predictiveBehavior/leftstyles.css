@@ -1,0 +1,53 @@
+.left-table {
+  width: 50%;
+  overflow-y: auto;
+  overflow-x: auto;
+  /* border-radius: 15px; */
+}
+
+.behavior-left {
+  width: 50%;
+  overflow: hidden;
+  padding-top: 10px;
+  /* padding-top: 50px; */
+}
+
+.left-table > :first-child > div > div > :nth-child(2) .rdt_TableRow {
+  /* Apply your desired styles */
+  /* Example: Highlight first child */
+  border-bottom: none !important;
+}
+.left-table > :first-child > div > div > :nth-child(2) {
+  /* Apply your desired styles */
+  /* Example: Highlight first child */
+  background-color: #1b1c1e !important;
+}
+.left-table > :first-child > div > div {
+  /* Apply your desired styles */
+  /* Example: Highlight first child */
+  background-color: #1b1c1e !important;
+}
+/* #1b1c1e; */
+
+.left-table > :nth-child(2) > nav {
+  display: none;
+}
+
+.left-table > :first-child > div > div > div .rdt_TableHeadRow > :first-child {
+  background-color: #27292d;
+  border-radius: 5px;
+}
+
+.left-table
+  .rdt_Table
+  .rdt_TableHeadRow
+  .rdt_TableCol
+  .rdt_TableCol_Sortable
+  div {
+  white-space: normal;
+  text-align: center;
+}
+
+.left-table .rdt_Table .rdt_TableHeadRow {
+  border-radius: 5px;
+}

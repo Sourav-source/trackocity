@@ -1,0 +1,57 @@
+.cohort-table .rdt_Table .rdt_TableHeadRow {
+  /* background-color: #1b1c1e; */
+  background-color: #232428;
+  color: #d5d900;
+}
+
+.cohort-table {
+  width: 50%;
+  padding-top: 10px;
+  /* padding-top: 50px; */
+  overflow: auto;
+}
+
+.cohort-table
+  .rdt_Table
+  .rdt_TableHeadRow
+  > .rdt_TableCol
+  > .rdt_TableCol_Sortable
+  > div {
+  text-wrap: nowrap;
+  text-align: center;
+  white-space: break-spaces !important;
+}
+
+.cohort-table > div {
+  /* overflow-x: scroll; */
+}
+
+.cohort-table .rdt_TableBody .rdt_TableRow {
+  border: none;
+}
+
+.cohort-table .rdt_Table .rdt_TableHeadRow > [data-column-id="1"] {
+  /* background-color: #1b1c1e; */
+  background-color: #232428;
+}
+
+/* .rdt_TableBody .rdt_TableCell > div {
+  height: 100%;
+  width: 100%;
+} */
+
+.cohort-col-top-span {
+  font-size: 11px;
+  position: relative;
+  left: 4px;
+  top: 4px;
+}
+.cohort-col-bottom-span {
+  font-size: 11px;
+  position: relative;
+  right: 4px;
+  bottom: 4px;
+  text-align: right;
+  max-width: fit-content;
+  margin-left: auto;
+}

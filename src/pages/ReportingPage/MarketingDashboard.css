@@ -1,0 +1,192 @@
+body {
+  background-color: #111315;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+/* React Flow container */
+.react-flow {
+  background-color: #111315;
+}
+
+/* Node styling */
+.node-card {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: #1e2023;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  width: 220px;
+  text-align: left;
+  color: #ccc;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.node-header {
+  font-size: 1rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.node-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.node-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.node-content div {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.node-content strong {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Overall node styling */
+.node-card.overall {
+  background: #1e2023;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 12px rgba(255, 122, 0, 0.2);
+}
+
+.overall-revenue {
+  font-size: 1.8rem !important;
+  font-weight: bold !important;
+  color: white !important;
+  margin-top: 6px;
+  margin-bottom: 4px;
+}
+
+.overall-sales {
+  font-size: 1.1rem !important;
+  font-weight: 500 !important;
+  color: white !important;
+}
+
+.overall-percent {
+  color: #aaa;
+  font-weight: normal;
+}
+
+/* Connection handles */
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+  background-color: #333 !important;
+  border: 2px solid #444;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+/* Position the handles so they overlap the node edge */
+.react-flow__handle-right {
+  right: -4px;
+}
+
+.react-flow__handle-left {
+  left: -4px;
+}
+
+/* Edge styling for dark background */
+.dark-edge .react-flow__edge-path {
+  stroke: #333;
+  stroke-width: 1.5;
+}
+
+.highlighted-edge .react-flow__edge-path {
+  stroke: #f97316 !important;
+  stroke-width: 2 !important;
+}
+
+/* Selected node styling */
+.react-flow__node.selected .node-card,
+.highlighted-node .node-card {
+  border: 1px solid #f97316;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.5), 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Background */
+.react-flow__background {
+  background-color: #111315;
+}
+
+/* Controls styling */
+.react-flow__controls {
+  background-color: #1e2023;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  padding: 4px;
+}
+
+.react-flow__controls-button {
+  background-color: transparent;
+  border: none;
+  color: #ccc;
+  padding: 5px;
+  border-radius: 4px;
+  margin: 2px;
+}
+
+.react-flow__controls-button:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.react-flow__controls-button svg {
+  fill: #ccc;
+}
+
+/* Minimap styling */
+.react-flow__minimap {
+  background-color: #1e2023;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Make node text more visible */
+.react-flow__node-default {
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Node selection */
+.react-flow__node.selected {
+  box-shadow: none;
+}
+
+/* For the curved edges */
+.react-flow__edge-path {
+  stroke-width: 1.5;
+  stroke: #333;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+/* Overall node */
+.overall-node .node-card {
+  background: #1e2023;
+}
+

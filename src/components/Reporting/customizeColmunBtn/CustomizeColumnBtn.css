@@ -1,0 +1,104 @@
+.columns-container {
+  position: relative;
+  display: inline-block;
+  font-family: "Lato";
+}
+
+/* Tooltip-specific styles */
+.columns-tooltip {
+  z-index: 9 !important;
+  /* -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px); */
+  background: #27282b;
+  box-shadow: 0px 4px 4px 0px #00000040;
+  opacity: 1;
+}
+
+.tooltip-popup-content {
+  width: 200px;
+  /* -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px); */
+  background: #27282b;
+  box-shadow: 0px 4px 4px 0px #00000040;
+  opacity: 1;
+}
+
+.popup-content {
+}
+
+.section-title {
+  font-size: 15px;
+  color: #1b1c1e;
+  font-weight: 600;
+  margin-bottom: 8px;
+  padding: 0 4px;
+  background: #d0d1d4;
+  padding: 8px;
+}
+
+.subsection-title {
+  font-size: 12px;
+  color: #1b1c1e;
+  margin-bottom: 4px;
+  padding: 0 4px;
+  background: #d0d1d4;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.option-item:hover {
+  background-color: #374151;
+}
+
+.radio-input {
+  width: 12px;
+  height: 12px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.option-text {
+  font-size: 14px;
+  color: #e5e7eb;
+  user-select: none;
+}
+
+.Customise-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-top: 1rem;
+}
+
+.customise-button {
+  width: fit-content;
+  padding: 8px 12px;
+  background-color: #d5d900;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: inherit;
+}
+
+.customise-button:hover {
+  background-color: #facc15;
+}

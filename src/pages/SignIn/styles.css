@@ -1,0 +1,403 @@
+/* @media screen and (min-width: 2000px) {
+  .signin-form-container {
+    max-width: 40vw;
+    width: 100%;
+    height: 65%;
+  }
+}
+@media screen and (max-width: 1999px) {
+  .signin-form-container {
+    max-width: 35%;
+    width: 100%;
+    height: 65%;
+  }
+} */
+
+.signin-form-container {
+  /* width: 582.687px; */
+  height: 70%;
+  flex-shrink: 0;
+  flex-shrink: 0;
+
+  border-radius: 21.204px;
+  background: linear-gradient(
+    146deg,
+    rgba(88, 87, 87, 0.15) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  box-shadow: 3.39265px 3.39265px 19.84698px 0px rgba(0, 0, 0, 0.49);
+  backdrop-filter: blur(4.240807056427002px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 45px 50px;
+}
+/* .input-box-container {
+  width: 100%;
+} */
+
+.form-starting {
+  height: 60%;
+  width: 100%;
+
+  margin-top: 20px;
+  display: grid;
+
+  gap: 30px;
+}
+
+.form-flex {
+  height: 90%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.input-field-with-icon-signin {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.input-field-with-icon-signin .input-icon-signin {
+  position: absolute;
+  font-size: 1rem;
+  top: 20px;
+  right: 16px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.signin-heading {
+  height: 10%;
+  color: #fff;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 25.694px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.signin-label {
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 1.1rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.signin-input-field {
+  width: 100%;
+
+  height: 47px;
+  padding: 13px 9px;
+  gap: 9px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  border: 0.848px solid #fff;
+  background-color: transparent;
+  margin-top: 5px;
+
+  /* color: #716F6F; */
+  color: white;
+  outline: none;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.password-error-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.error-msg {
+  color: #c7cb00;
+  font-family: Montserrat;
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.signin-button {
+  width: 100%;
+  display: flex;
+  color: white;
+  border: none;
+  font-family: Lato;
+  font-size: 1.2rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: capitalize;
+  cursor: pointer;
+
+  padding: 8.565px 23.981px;
+  justify-content: center;
+  align-items: center;
+  gap: 8.565px;
+  border-radius: 66.804px;
+  background: #ff7b00;
+  box-shadow: 0px 3.426px 9.421px 0px rgba(0, 0, 0, 0.2);
+}
+.msg {
+  color: #fff;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.spread {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.msg-signup {
+  color: #c7cb00;
+  font-family: Montserrat;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.signup-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.login-pwd-wiew {
+  position: absolute;
+  right: 15px;
+  color: #808093;
+  font-size: 22px;
+  top: 52%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.login-pwd-wiew:hover {
+  color: #ff5733;
+}
+
+/* MEDIA QUERIES START HERE  */
+
+/* Extra Large Screens (greater than 1200px) */
+/* @media only screen and (min-width: 1200px) {
+  .signin-form-container {
+    height: 700px;
+    padding: 60px;
+  }
+} */
+
+/* Large Screens (992px - 1199px) */
+/* @media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .signin-form-container {
+    height: 650px;
+    padding: 50px;
+  }
+} */
+
+/* Medium Screens (768px - 991px) */
+/* @media only screen and (min-width: 768px) and (max-width: 991px) {
+  .signin-form-container {
+    height: 550px;
+    padding: 40px;
+  }
+} */
+
+/* Small Screens (up to 767px) */
+/* @media only screen and (max-width: 767px) {
+  .signin-form-container {
+    height: 80%;
+    width: 80vw;
+    padding: 120px 30px;
+    position: absolute;
+    bottom: 0;
+    border-radius: 35px 35px 0 0;
+    min-width: 625px;
+  }
+} */
+
+/* Extra Small Screens (up to 576px) */
+/* @media only screen and (max-width: 576px) {
+  .signin-form-container {
+    height: 80%;
+    width: 10vw;
+    min-width: 546px;
+    padding: 120px 30px;
+    position: absolute;
+    bottom: 0;
+    border-radius: 35px 35px 0 0;
+  }
+} */
+/* @media only screen and (min-width: 600px) and (max-width: 780px) {
+  .signin-form-container {
+    width: 80%;
+    height: %;
+  }
+  .signin-heading {
+    font-size: 20px;
+    margin-bottom: 60px;
+  }
+
+  .form-starting {
+    gap: 2px;
+    width: 100%;
+  }
+
+  .signin-input-field {
+    width: 100%;
+  }
+  .signin-button {
+    width: 100%;
+  }
+  .error-msg {
+    font-size: 14px;
+  }
+  .msg-signup {
+    font-size: 14px;
+  }
+  .msg {
+    font-size: 14px;
+  }
+  .signup-link {
+    position: absolute;
+    bottom: 40px;
+  }
+} */
+
+@media only screen and (max-width: 599px) {
+  .signin-form-container {
+    width: 385.32px !important;
+    height: 436px !important;
+    flex-shrink: 0;
+    max-width: 80%;
+
+    gap: 0px;
+    border-radius: 12.93px 12.93px 12.93px 12.93px;
+  }
+
+  .input-box-container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .signin-input-field {
+    height: 27.93px;
+  }
+  .signin-heading {
+    width: 185px;
+    height: 20px;
+    top: 62.06px;
+    left: 85.92px;
+    gap: 0px;
+
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 19.5px;
+    text-align: center;
+    white-space: nowrap;
+    margin-top: 10px;
+  }
+  .form-starting {
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .signin-label {
+    font-family: Montserrat;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 14.63px;
+    text-align: left;
+  }
+
+  .input-field-with-icon-signin .input-icon-signin {
+    position: absolute;
+    font-size: 12px;
+    top: 13px;
+    right: 16px;
+    color: #aaa;
+    cursor: pointer;
+  }
+
+  .error-msg {
+    font-size: 10px;
+  }
+  .login-pwd-wiew {
+    font-size: 16px;
+    top: 44%;
+    right: 14px;
+  }
+  .signin-button {
+    width: 100%;
+    height: 25.34px;
+    font-size: 12.41px;
+  }
+  .signin-input-field {
+    font-size: 12px;
+  }
+
+  .form-starting {
+    margin-top: 20px;
+  }
+
+  .msg-signup {
+    font-size: 11px;
+  }
+  .msg {
+    font-size: 11px;
+  }
+
+  .signin-form-container {
+    padding: 20px 35px;
+  }
+}
+
+@media screen and (max-height: 800px) {
+  .signin-form-container {
+    /* height: 90%; */
+    margin-top: -50px;
+  }
+}
+@media screen and (min-width: 926px) {
+  .signin-form-container {
+    max-width: 485px;
+    width: 70%;
+  }
+}
+@media screen and (min-width: 600px) and (max-width: 750px) {
+  .signin-form-container {
+    max-width: 80%;
+    /* height: 65%; */
+    width: 100%;
+  }
+}
+@media screen and (min-width: 751px) and (max-width: 925px) {
+  .signin-form-container {
+    max-width: 65%;
+    /* height: 65%; */
+    width: 100%;
+  }
+}

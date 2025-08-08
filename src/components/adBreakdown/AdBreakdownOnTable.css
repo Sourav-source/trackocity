@@ -1,0 +1,15 @@
+.show-add-breakdown-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px; /* optional spacing between icon and text */
+  border-bottom: 1px solid transparent;
+  padding-bottom: 1px; /* for spacing under the text/icon */
+  /* transition: border-color 0.3s ease; */
+  width: fit-content;
+  font-size: 12px;
+}
+
+.show-add-breakdown-text:hover {
+  border-color: currentColor;
+  color: #d5d900;
+}

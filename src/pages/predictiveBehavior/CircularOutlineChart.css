@@ -1,0 +1,26 @@
+.chart-outline {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.chart-inner {
+  width: 210px;
+  height: 210px;
+  background-color: #1b1c1e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-text {
+  text-align: center;
+  color: #fff;
+  font-size: 16px;
+  font-family: Montserrat;
+}

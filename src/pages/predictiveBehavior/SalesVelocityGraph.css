@@ -1,0 +1,63 @@
+.sales-vel-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.875rem;
+}
+
+.sales-vel-title {
+  color: #c9cd01;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.sales-vel-head-switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.938rem;
+}
+
+.switch-text {
+  color: #cacacb;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+}
+
+.switch-text-selected {
+  color: #fff;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.sales-velchart-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.938rem;
+  width: 100%;
+}
+
+.sales-rad-chart-wrapper {
+  width: 40%;
+}
+
+.sales-horz-chart-wrapper {
+  border: 0.5px solid #424244;
+  border-radius: 6px;
+  padding: 5px;
+  width: 52%;
+}
+
+
+.sales-rad-chart-wrapper{
+ 
+}
+.sales-horz-chart-wrapper{
+  margin-left: -140px;
+}
